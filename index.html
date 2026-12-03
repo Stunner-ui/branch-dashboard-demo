@@ -133,4 +133,5 @@ const T=[['Master View','m'],['Stock Summary','s'],['LC Units','l'],['Invoice Va
 T.forEach(([n,k])=>{const b=document.createElement('div');b.className='tab';b.id='t'+k;b.textContent=n;b.onclick=()=>show(k);$('#tabs').append(b)});
 function show(k){T.forEach(([,x])=>{$('#v'+x).hidden=x!==k;$('#t'+x).classList.toggle('on',x===k)})}
 mRender();sRender();lRender();iRender();show('m');
-</script></body></html>
+</script></body>
+</html>
